@@ -1,0 +1,10 @@
+name: solana-tx-storyteller
+description: "Narrate any Solana transaction in human-readable format: swaps, transfers, NFT events, staking, and more. Powered by Helius Enhanced API."
+runtime: typescript
+entry: dist/index.js
+build:
+  command: npm run build
+env:
+  - name: HELIUS_API_KEY
+    required: true
+    description: "Helius API key for Solana RPC and Enhanced Transactions API"
